@@ -1,0 +1,5 @@
+package com.ex.Gateway.Config;
+
+public class SecurityConfig {
+
+}

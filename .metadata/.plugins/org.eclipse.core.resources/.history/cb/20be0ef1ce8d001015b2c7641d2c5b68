@@ -1,0 +1,5 @@
+package com.ex.Areas.Repository;
+
+public interface AreaRepository {
+
+}

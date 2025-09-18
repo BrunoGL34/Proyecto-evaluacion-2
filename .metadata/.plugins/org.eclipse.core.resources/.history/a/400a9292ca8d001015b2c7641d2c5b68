@@ -1,0 +1,5 @@
+package com.ex.Empleados.Dominio;
+
+public class Empleado {
+
+}
